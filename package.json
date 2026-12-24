@@ -1,0 +1,8 @@
+{
+  "name": "frostbites-phone-controller",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frostbites Christmas platform game with a phone-as-controller mode",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"qrcode": "^1.5.4", "ws": "^8.18.0"}
+}
